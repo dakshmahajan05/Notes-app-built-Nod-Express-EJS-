@@ -1,0 +1,3 @@
+this is a notes app built with node,express,ejs along with node file system
+this will dynamically create a seperate file for each note
+
